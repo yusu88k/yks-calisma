@@ -1,0 +1,19 @@
+[package]
+name = "yks-app"
+version = "0.1.0"
+edition = "2021"
+description = "YKS Çalışma"
+
+[lib]
+name = "yks_app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-clipboard-manager = "2"
+yks_core = { path = "../core" }
+serde_json = { workspace = true }

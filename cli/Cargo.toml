@@ -1,0 +1,13 @@
+[package]
+name = "yks"
+version = "0.1.0"
+edition = "2021"
+description = "YKS calisma uygulamasinin komut satiri. Yapay zeka ajanlari uygulamayi bununla kontrol eder."
+
+[[bin]]
+name = "yks"
+path = "src/main.rs"
+
+[dependencies]
+yks_core = { path = "../core" }
+serde_json = { workspace = true }

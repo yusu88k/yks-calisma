@@ -1,0 +1,14 @@
+node_modules/
+dist/
+target/
+src-tauri/gen/schemas/
+*.log
+.DS_Store
+# kitap PDF'leri repoya girmez (telif + boyut)
+kitap-paketleri/**/*.pdf
+araclar/__pycache__/
+test-veri/
+ekran/
+kitap-paketleri/**/onizleme/
+YKS-Calisma.apk
+YKS-Calisma.apk.idsig
